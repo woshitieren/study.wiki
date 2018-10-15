@@ -27,11 +27,10 @@ def confirmadd():
 </tr>
 {% endfor %}
 </table>
-sssssssssssssssssss
-s
-
-ss
-ssss
-
-ss
-sss
+# 3.增加用户html
+#action表单增加跳转到某个路由
+<form action='/confirmadd'>
+user:<input type="text" name='user'>
+pwd:<input type="text" name='pwd'>
+<input type="submit" value="add user">
+</form>
