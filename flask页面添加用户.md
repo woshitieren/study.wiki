@@ -1,5 +1,4 @@
-Welcome to the study wiki!
-1.程序
+# 1.程序
 @app.route('/userlist')
 def userlist():
 	userlist = []
@@ -17,7 +16,7 @@ def confirmadd():
 	with open('user.txt','a') as f:
 		f.write(user+':'+pwd+'\n')
 	return redirect('/userlist')
-2.用户列表
+# 2.用户列表
 #href超链接跳转
 <a href="/adduser">add_user</a>
 <table border="1">
@@ -28,7 +27,7 @@ def confirmadd():
 </tr>
 {% endfor %}
 </table>
-3.增加用户html
+# 3.增加用户html
 #action表单增加跳转到某个路由
 <form action='/confirmadd'>
 user:<input type="text" name='user'>
